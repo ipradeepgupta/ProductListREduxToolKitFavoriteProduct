@@ -1,0 +1,62 @@
+# Node / Package Manager
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+
+# React Native / Metro
+.metro-health-check*
+.metro-cache/
+.haste/
+react-native-packager-cache-*
+npm-pack-cache/
+.cache/
+
+#bundle
+vendor/
+.bundle/
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/captures/
+android/.idea/
+android/*.iml
+android/gradlew
+android/gradlew.bat
+android/app/.cxx
+
+# Android keystores (VERY IMPORTANT)
+*.keystore
+*.jks
+
+# iOS
+ios/build/
+ios/Pods/
+ios/Podfile.lock
+ios/.idea/
+ios/.DS_Store
+
+# Xcode user data
+ios/**/xcuserdata/
+ios/**/DerivedData/
+
+# macOS / Windows / Linux
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
+
+# IDEs / Editors
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.iml
+
